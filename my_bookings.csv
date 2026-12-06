@@ -1,0 +1,4 @@
+booking_id,customer_name,service_id,service_name,category,booking_date,time_slot,estimated_price_pkr,status,cancellation_fee_pkr
+B001,Daniya,S001,AC Repair,Home Services,2027-01-03,20:30,4250,Booked,0
+B002,Daniya khan,S002,Electrician,Home Services,2027-01-03,02:32,1900,Booked,0
+B003,Daniya,S002,Electrician,Home Services,2027-01-03,02:32,1900,Booked,0
