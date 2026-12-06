@@ -1,5 +1,0 @@
-| Test | Expected Result | Actual Result | Status |
-|---|---|---|---|
-| Normal booking | Booking saved successfully | B001 created, PKR 2,300 | PASS |
-| Invalid service ID | Reject invalid ID and ask again | S999 rejected | PASS |
-| Cancellation | Cancel booking and calculate fee | B001 cancelled, PKR 0 | PASS |
